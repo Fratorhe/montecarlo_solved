@@ -13,6 +13,7 @@ To add yourself (the classic open-source contribution):
 
 TSC 2026/2027
 ~~~~~~~~~~~~~
+- Balazs Szabo
 
 TSC 2025/2026
 ~~~~~~~~~~~~~
